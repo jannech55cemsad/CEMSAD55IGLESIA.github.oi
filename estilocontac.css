@@ -1,0 +1,186 @@
+/* --- Estilos para la sección de ubicación --- */
+.seccion-ubicacion {
+  max-width: 1200px;
+  margin: 50px auto; /* Separa el mapa de la galería de imágenes */
+  padding: 0 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.seccion-ubicacion h2 {
+  color: #09061d;
+  margin-bottom: 10px;
+  font-size: 2rem;
+}
+
+.seccion-ubicacion p {
+  color: #55b6f7;
+  margin-bottom: 30px;
+}
+
+/* Contenedor del mapa para hacerlo responsivo */
+.contenedor-mapa {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15); /* Sombra elegante para el mapa */
+  border: 1px solid #ddd;
+}
+
+.contenedor-mapa iframe {
+  display: block;
+  width: 100%; /* Asegura que ocupe todo el ancho disponible */
+}
+
+
+
+* --- Nueva Sección de Ubicación Formal --- */
+.seccion-ubicacion {
+  max-width: 1000px; /* Un poco más estrecho para mayor elegancia */
+  margin: 60px auto;
+  padding: 0 20px;
+  text-align: center;
+  font-family: 'Georgia', 'Times New Roman', serif; /* Tipografía clásica y formal */
+}
+
+
+
+
+
+/* Título en Azul Marino Intenso */
+.titulo-formal {
+  color: #0b1324; 
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  letter-spacing: 0.5px;
+}
+
+/* Párrafos en Azul Marino Suave */
+.texto-formal {
+  color: #3a81f3;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 25px;
+  font-family: 'Arial', sans-serif; /* Para mejor legibilidad del texto corrido */
+}
+
+/* Teléfono en Rojo Vino de Alta Costura */
+.telefono-formal {
+  color: #A8201A !important; /* Asegura el tono rojo incluso en dispositivos móviles */
+  font-weight: bold;
+  font-size: 1.2rem;
+  text-decoration: none; /* Elimina la línea subrayada del enlace */
+  border-bottom: 1px dashed #A8201A; /* Añade una línea discontinua elegante abajo */
+  transition: color 0.3s ease;
+}
+
+/* Efecto sutil al pasar el cursor sobre el teléfono */
+.telefono-formal:hover {
+  color: #DC2626 !important; /* Un rojo un poco más vivo al interactuar */
+}
+
+/* Contenedor adaptado del mapa */
+.contenedor-mapa {
+  margin-top: 35px;
+  border-radius: 8px; /* Bordes redondeados más discretos y formales */
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08); /* Sombra difuminada y suave */
+  border: 1px solid #E2E8F0;
+}
+
+.contenedor-mapa iframe {
+  display: block;
+}
+
+
+
+
+/* ==========================================================================
+   SECCIÓN: UBICACIÓN DE LA IGLESIA (Aislado para evitar conflictos)
+   ========================================================================== */
+
+/* Fondo general de la sección y centrado de texto */
+.modulo-iglesia-localizado .seccion-ubicacion-premium {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  padding: 60px 20px;
+  text-align: center;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* Tarjeta contenedora del texto informativo */
+.modulo-iglesia-localizado .tarjeta-contenido {
+  max-width: 800px;
+  margin: 0 auto 40px auto;
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  border-top: 5px solid #1a365d; /* Color azul institucional */
+}
+
+/* Título principal */
+.modulo-iglesia-localizado .titulo-formal-premium {
+  color: #1a365d;
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+/* Párrafos de texto */
+.modulo-iglesia-localizado .texto-formal-premium {
+  color: #4a5568;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* Separador del bloque de contacto */
+.modulo-iglesia-localizado .bloque-contacto {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #e2e8f0;
+}
+
+/* Botón interactivo de teléfono */
+.modulo-iglesia-localizado .telefono-formal-premium {
+  display: inline-block;
+  background-color: #2b6cb0;
+  color: #ffffff;
+  padding: 12px 28px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(43, 108, 176, 0.2);
+}
+
+/* Efecto hover (al pasar el cursor) en el botón */
+.modulo-iglesia-localizado .telefono-formal-premium:hover {
+  background-color: #1a365d;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(26, 54, 93, 0.3);
+}
+
+/* Contenedor externo del mapa */
+.modulo-iglesia-localizado .contenedor-mapa-premium {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Marco estético para el mapa de Google */
+.modulo-iglesia-localizado .wrapper-iframe {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+  border: 4px solid #ffffff;
+}
+
+/* Ajuste del elemento iframe */
+.modulo-iglesia-localizado iframe {
+  display: block;
+  width: 100%;
+  height: 450px;
+}

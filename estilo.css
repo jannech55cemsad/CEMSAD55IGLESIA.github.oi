@@ -1,0 +1,299 @@
+/* ==========================================
+   1. RESETEO Y FUENTE GENERAL
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Hace que el cálculo de tamaños sea más exacto */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Una tipografía limpia y profesional */
+}
+
+body {
+    background-color: #f4f6f7; /* Un fondo gris casi blanco muy sutil para que resalte el menú */
+    padding: 20px;
+}
+
+/* ==========================================
+   2. DISEÑO DEL CONTENEDOR (NAV)
+   ========================================== */
+nav {
+    background-color: #333a42; /* Un gris oscuro elegante y profesional para el fondo del menú */
+    border-bottom: 4px solid #00a8e8; /* Una línea delgada de color azul cielo brillante en la parte inferior */
+    border-radius: 8px; /* Bordes ligeramente redondeados para un look moderno */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Sombra suave para darle profundidad y efecto flotante */
+}
+
+/* ==========================================
+   3. DISPOSICIÓN HORIZONTAL (UL)
+   ========================================== */
+.menu {
+    display: flex; /* Activamos Flexbox para alinear los elementos en filas fácilmente */
+    flex-direction: row; /* Ordena los elementos de forma horizontal */
+    justify-content: center; /* Centra el menú horizontalmente (cambia a 'flex-start' si lo quieres a la izquierda) */
+    list-style: none; /* Quita los puntitos negros por defecto de las listas */
+}
+
+/* ==========================================
+   4. ESTILO DE LOS ENLACES (A)
+   ========================================== */
+.menu li a {
+    display: block; /* Convierte el enlace en un bloque para que todo el recuadro sea clickeable */
+    padding: 18px 25px; /* Espaciado interno: arriba/abajo y lados. Da amplitud */
+    color: #e0e6ed; /* Color de texto gris claro muy suave y elegante */
+    text-decoration: none; /* Quita el subrayado feo por defecto de los enlaces */
+    font-weight: 600; /* Hace la letra un poco más gruesa y legible */
+    text-transform: uppercase; /* Convierte el texto a mayúsculas para un estilo más corporativo */
+    font-size: 14px; /* Tamaño de letra ideal para navegación */
+    letter-spacing: 1px; /* Un pequeño espacio entre letras para mejorar la estética */
+    transition: all 0.3s ease; /* Efecto visual: cualquier cambio tardará 0.3 segundos de forma suave */
+}
+
+/* ==========================================
+   5. EFECTOS VISUALES (HOVER / AL PASAR EL MOUSE)
+   ========================================== */
+.menu li a:hover {
+    background-color: #00a8e8; /* El fondo cambia a azul cielo al pasar el cursor */
+    color: #ffffff; /* El texto se vuelve completamente blanco para contrastar */
+    transform: translateY(-2px); /* Efecto visual de "subida": el botón se eleva 2 píxeles */
+}
+
+
+
+
+
+
+/* Contenedor principal de la cuadrícula */
+.galeria-grid1 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* Crea 4 columnas del mismo tamaño */
+  gap: 15px; /* Espaciado idéntico entre imágenes */
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Contenedor de cada imagen (recorta el desborde del zoom) */
+.item-imagen1 {
+  overflow: hidden; 
+  border-radius: 8px; /* Bordes ligeramente redondeados */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra suave */
+}
+
+/* Configuración interna de las imágenes */
+.item-imagen1 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Mantiene la proporción sin deformar */
+  aspect-ratio: 1 / 1; /* Obliga a que sean perfectamente cuadradas */
+  display: block;
+  transition: transform 0.3s ease, filter 0.3s ease; /* Transición suave de la animación */
+}
+
+/* Efecto al pasar el cursor (Hover) */
+.item-imagen:hover img {
+  transform: scale(1.08); /* Hace zoom hacia adelante */
+  filter: brightness(85%); /* Oscurece un poco la foto */
+}
+
+div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+      width: 100%;
+  height: 100%;
+}
+
+.galeria-grid1 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Crea 2 columnas iguales */
+    gap: 15px; /* Espacio de separación entre las imágenes */
+    justify-items: center; /* Centra las imágenes horizontalmente */
+}
+
+.item-imagen1 img {
+    width: 100%; /* Hace que las imágenes se adapten al contenedor */
+    height: auto; /* Mantiene la proporción original */
+    display: block;
+}
+
+
+
+
+
+
+
+
+/* Contenedor principal de la cuadrícula */
+.galeria-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* Crea 4 columnas del mismo tamaño */
+  gap: 15px; /* Espaciado idéntico entre imágenes */
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Contenedor de cada imagen (recorta el desborde del zoom) */
+.item-imagen {
+  overflow: hidden; 
+  border-radius: 8px; /* Bordes ligeramente redondeados */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra suave */
+}
+
+/* Configuración interna de las imágenes */
+.item-imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Mantiene la proporción sin deformar */
+  aspect-ratio: 1 / 1; /* Obliga a que sean perfectamente cuadradas */
+  display: block;
+  transition: transform 0.3s ease, filter 0.3s ease; /* Transición suave de la animación */
+}
+
+/* Efecto al pasar el cursor (Hover) */
+.item-imagen:hover img {
+  transform: scale(1.08); /* Hace zoom hacia adelante */
+  filter: brightness(85%); /* Oscurece un poco la foto */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Estilos Generales del Footer */
+.site-footer {
+    background-color: #1e293b;
+    color: #f1f5f9;
+    font-family: sans-serif;
+    padding: 40px 0 0 0;
+    width: 100%; /* Asegura que no desborde el cuerpo */
+    box-sizing: border-box;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    justify-content: space-between;
+    gap: 20px; /* Controla el espacio entre columnas de forma limpia */
+}
+
+.footer-section {
+    flex: 1 1 250px; /* Permite encogerse y crecer correctamente */
+    margin: 10px 0; /* Eliminados los márgenes laterales que causaban desborde */
+    box-sizing: border-box;
+}
+
+/* Títulos y Textos */
+.footer-section h2, .footer-section h3 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.footer-section p {
+    color: #cbd5e1;
+    line-height: 1.6;
+}
+
+/* Enlaces de Navegación */
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+    color: #38bdf8;
+}
+
+/* Iconos de Redes Sociales */
+.social-icons {
+    display: flex;
+    flex-wrap: wrap; /* Evita que los iconos se salgan en pantallas mini */
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.social-icons a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background-color: #334155;
+    color: #f1f5f9;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 18px;
+    transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+    transform: translateY(-3px);
+    color: #ffffff;
+}
+
+.social-icons .icon-facebook:hover { background-color: #1877f2; }
+.social-icons .icon-instagram:hover { background-color: #30e139; }
+.social-icons .icon-x:hover { background-color: #000000; }
+.social-icons .icon-linkedin:hover { background-color: #0077b5; }
+
+/* Barra Inferior de Copyright */
+.footer-bottom {
+    background-color: #0f172a;
+    color: #94a3b8;
+    text-align: center;
+    padding: 15px 20px;
+    margin-top: 30px;
+    font-size: 14px;
+    border-top: 1px solid #334155;
+}
+
+
+
+
+.social-icons {
+    display: flex;
+    gap: 15px; /* Espacio entre los logos */
+}
+
+.social-logo {
+    width: 40px;  /* Ajusta el tamaño horizontal */
+    height: 40px; /* Ajusta el tamaño vertical */
+    object-fit: contain; /* Evita que la imagen se deforme */
+    transition: transform 0.3s ease;
+}
+
+.social-logo:hover {
+    transform: scale(1.1); /* Efecto visual al pasar el mouse */
+}
